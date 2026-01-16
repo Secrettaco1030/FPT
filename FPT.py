@@ -23,7 +23,9 @@ background=pygame.image.load("images/nfbg.jpg")
 background=pygame.transform.scale(background,(SCREEN_WIDTH,SCREEN_HEIGHT))
 screen.blit(background,(0,0))
 background_music=pygame.mixer.Sound("sounds/menumusic.mp3")
-background_music.play()
+for i in range(3):
+    background_music.play(-1)
+
 
 while running:
     mousepressed=False
